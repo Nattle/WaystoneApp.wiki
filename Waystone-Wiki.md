@@ -11,12 +11,11 @@
 
 ⏲️ 1.9
 - Manual item tracking
-- replace placeholder assets
 
 ⏲️ 2.0
 - iOS support
 
 ⏲️ 2.1
-- Manual item tracking
+- Saved runs (pack, server, slot, password, etc)
 
 
