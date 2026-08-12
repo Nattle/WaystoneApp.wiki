@@ -12,10 +12,11 @@
 ⏲️ 1.9
 - Manual item tracking
 
-⏲️ 2.0
+⏲️ 1.10
 - iOS support
+
+⏲️ 2.0
+- Public release!
 
 ⏲️ 2.1
 - Saved runs (pack, server, slot, password, etc)
-
-
