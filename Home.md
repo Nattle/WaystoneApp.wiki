@@ -9,14 +9,22 @@
 
 ### Plans
 
-⏲️ 1.9
+⏲️ n+1
 - Manual item tracking
 
-⏲️ 1.10
+⏲️ n+2
 - iOS support
 
 ⏲️ 2.0
 - Public release!
 
-⏲️ 2.1
+⏲️ 2 n+1
 - Saved runs (pack, server, slot, password, etc)
+
+⏲️ 2 n+2
+- iPad / desktop layout
+
+
+
+
+
