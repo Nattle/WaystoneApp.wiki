@@ -25,6 +25,7 @@
 - iPad / desktop layout
 
 
-
-
+⏲️ 3.0
+- Desktop / iPad UI
+- PC: Lua support, pack downloading
 
