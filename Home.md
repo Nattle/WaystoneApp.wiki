@@ -10,9 +10,6 @@
 ### Plans
 
 ⏲️ n+1
-- Manual item tracking
-
-⏲️ n+2
 - iOS support
 
 ⏲️ 2.0
@@ -22,7 +19,10 @@
 - Saved runs (pack, server, slot, password, etc)
 
 ⏲️ 2 n+2
-- iPad / desktop layout
+- Manual item tracking
+
+⏲️ 2 n+2
+- Debug console output?
 
 
 ⏲️ 3.0
