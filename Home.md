@@ -7,6 +7,14 @@
 🚀 1.8
 - first release to Discord
 
+🔜 1.9
+- iOS Luas support
+- Archipelago and Pack compatibility 
+  - deep dive into missing apis
+  - relaxed checks validation minor differences still match (capitalization and commas)
+  - Get the proper names for locations from the pack
+  - Respect packs AddLocation rather than blindly loading all locations
+
 ### Plans
 
 ⏲️ n+1
