@@ -8,7 +8,7 @@
 - first release to Discord
 
 🔜 1.9
-- iOS Luas support
+- iOS Lua support
 - Archipelago and Pack compatibility 
   - deep dive into missing apis
   - relaxed checks validation minor differences still match (capitalization and commas)
