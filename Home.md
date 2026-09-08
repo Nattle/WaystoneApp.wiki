@@ -12,18 +12,23 @@
 - Archipelago, Pack, and Lua compatibility deep dive
 - UI refresh of Items/Goals 
 
+🚀  2.0
+- Public release!
+- Saved runs (pack, server, slot, password, etc)
+- Offline support
+
+🚀 2.1
+- Pack settings
+
 ### Plans
 
-⏲️ 2.0
-- Public release!
+⏲️ 📦 PackSanity 0.1.0
+- Initial release of pack loading toolkit
 
-⏲️ 2 n+1
-- Saved runs (pack, server, slot, password, etc)
+⏲️ 2.2.x
+- Entrance Randomization
 
-⏲️ 2 n+2
-- Manual item tracking
-
-⏲️ 2 n+2
+⏲️ 2.3.x
 - Debug console output?
 
 ⏲️ 3.0
