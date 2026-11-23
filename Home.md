@@ -20,13 +20,13 @@
 🚀 2.1
 - Pack settings
 
-🚀 2.1
+🚀 2.2
 - Entrance Randomization
 
-### Plans
-
-⏲️ 📦 PackSanity 0.1.0
+🚀 📦 PackSanity 0.1.0
 - Initial release of pack loading toolkit
+
+### Plans
 
 ⏲️ 2.3.x
 - Debug console output?
